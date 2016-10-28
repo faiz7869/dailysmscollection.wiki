@@ -1,0 +1,1 @@
+Welcome to the dailysmscollection wiki! we provide [cool whatsapp status quotes and sms](http://www.dailysmscollection.in/2015/05/cool-whatsapp-status.html)
